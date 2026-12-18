@@ -36,13 +36,6 @@ holds up under real load.
   <img src="https://skillicons.dev/icons?i=react,nodejs,docker,redis,git,github,linux,vscode&perline=8" alt="React, Node.js, Docker, Redis, Git, GitHub, Linux, VS Code" />
 </p>
 
-### Featured work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**redis-lab**](https://github.com/ratish032/redis-lab) | A Redis-compatible server written from scratch. Speaks RESP2, so real `redis-cli` and `redis-benchmark` work against it. Key expiry, append-only-file persistence. | Rust, Tokio |
-| [**BasePilot**](https://github.com/ratish032/coc-automation) | A Windows desktop app that plays a mobile strategy game the way a person does: screen capture, computer vision, OCR and clicks. Shipped as a single `.exe`. | Python, CV, OCR |
-| **typing-lab** *(private)* | A typing-speed test compiled to WebAssembly, with an analysis write-up and end-to-end QA report. | Rust, Leptos, WASM |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
