@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Software%20Developer&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20%E2%80%A2%20Web%20%E2%80%A2%20AI%2FML&descAlignY=58&descSize=18" alt="Software Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hey%20there%2C%20welcome%20aboard!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Glad%20you%20stopped%20by%20%E2%80%94%20make%20yourself%20at%20home&descAlignY=58&descSize=18" alt="Hey there, welcome aboard!" />
 </p>
 
 <p align="center">
   <a href="https://github.com/ratish032">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=640&lines=I+build+fast%2C+reliable+software.;Rust+for+systems.+Python+for+AI%2FML.;JavaScript+%26+TypeScript+for+the+web.;From+protocol+parsers+to+computer+vision." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=640&lines=Pull+up+a+chair+and+stay+a+while.;I+turn+coffee+and+curiosity+into+code.;Building+things+from+scratch+to+see+how+they+tick.;Always+learning.+Always+shipping.;Thanks+for+dropping+by!" alt="Typing intro" />
   </a>
 </p>
 
