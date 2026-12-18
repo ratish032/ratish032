@@ -44,13 +44,6 @@ holds up under real load.
 | [**BasePilot**](https://github.com/ratish032/coc-automation) | A Windows desktop app that plays a mobile strategy game the way a person does: screen capture, computer vision, OCR and clicks. Shipped as a single `.exe`. | Python, CV, OCR |
 | **typing-lab** *(private)* | A typing-speed test compiled to WebAssembly, with an analysis write-up and end-to-end QA report. | Rust, Leptos, WASM |
 
-### GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ratish032&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&hide_rank=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ratish032&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
 </p>
