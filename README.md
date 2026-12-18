@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ratish032">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=640&lines=Pull+up+a+chair+and+stay+a+while.;I+turn+coffee+and+curiosity+into+code.;Building+things+from+scratch+to+see+how+they+tick.;Always+learning.+Always+shipping.;Thanks+for+dropping+by!" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=640&lines=I+build+fast%2C+reliable+software.;Rust+for+systems.+Python+for+AI%2FML.;JavaScript+%26+TypeScript+for+the+web.;From+protocol+parsers+to+computer+vision." alt="Typing intro" />
   </a>
 </p>
 
